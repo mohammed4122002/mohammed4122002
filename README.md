@@ -13,7 +13,7 @@
 <a href="https://pluto-system-lake.vercel.app"><img src="https://img.shields.io/badge/Widd-Live%20Product-D4AF37?style=for-the-badge&labelColor=0B0F19" alt="Widd" /></a>
 <a href="https://sahihly.com"><img src="https://img.shields.io/badge/SAHihly-Live%20Product-D4AF37?style=for-the-badge&labelColor=0B0F19" /></a>
 <a href="https://airanktools.com"><img src="https://img.shields.io/badge/AI%20Rank-Live%20Product-D4AF37?style=for-the-badge&labelColor=0B0F19" /></a>
-<a href="https://linkedin.com/in/mohammed-abu-saada"><img src="https://img.shields.io/badge/LinkedIn-Connect-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0B0F19" /></a>
+<a href="https://linkedin.com/in/mohammed-abu-saada-858159265"><img src="https://img.shields.io/badge/LinkedIn-Connect-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0B0F19" /></a>
 
 <br/><br/>
 
@@ -178,7 +178,7 @@ I work across the full journey: understanding a problem, designing the workflow,
 
 <div align="center">
 
-<a href="https://linkedin.com/in/mohammed-abu-saada"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-D4AF37?style=for-the-badge&logo=linkedin&logoColor=0B0F19&labelColor=0B0F19" /></a>
+<a href="https://linkedin.com/in/mohammed-abu-saada-858159265"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-D4AF37?style=for-the-badge&logo=linkedin&logoColor=0B0F19&labelColor=0B0F19" /></a>
 <a href="mailto:mohammedsaadaang@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-FFFFFF?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0B0F19" /></a>
 <a href="https://github.com/mohammed4122002"><img src="https://img.shields.io/badge/GitHub-Follow-D4AF37?style=for-the-badge&logo=github&logoColor=0B0F19&labelColor=0B0F19" /></a>
 
