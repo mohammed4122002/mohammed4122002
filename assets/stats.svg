@@ -25,7 +25,7 @@
 <circle cx="317" cy="75.0" r="34" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="6"/>
 <circle cx="317" cy="75.0" r="34" fill="none" stroke="#D4AF37" stroke-width="6" stroke-linecap="round" stroke-dasharray="141.0 213.6" transform="rotate(-90 317 75.0)" filter="url(#glow)"><animate attributeName="stroke-dasharray" from="0 213.6" to="141.0 213.6" dur="1.6s" begin="0.18s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></circle>
 <circle cx="351" cy="75.0" r="3.5" fill="#FFF3C4" filter="url(#glow)"><animateTransform attributeName="transform" type="rotate" from="0 317 75.0" to="360 317 75.0" dur="5s" repeatCount="indefinite"/></circle>
-<text x="317" y="81.0" text-anchor="middle" font-size="19" font-weight="800" fill="url(#shimmer)">2</text>
+<text x="317" y="81.0" text-anchor="middle" font-size="19" font-weight="800" fill="url(#shimmer)">3</text>
 <text class="l" x="373" y="71.0" style="fill:#E6EDF3;font-weight:700">LIVE</text><text class="l" x="373" y="91.0">PRODUCTS</text></g>
 <g class="c" style="animation-delay:0.36s">
 <rect x="502" y="8" width="233" height="134" rx="16" fill="url(#card)" stroke="#D4AF37" stroke-opacity=".5"/>

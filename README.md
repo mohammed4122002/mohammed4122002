@@ -9,6 +9,8 @@
 
 <br/>
 
+<a href="https://abusaada.vercel.app"><img src="https://img.shields.io/badge/Portfolio-abusaada.vercel.app-FFFFFF?style=for-the-badge&labelColor=0B0F19" alt="Portfolio" /></a>
+<a href="https://pluto-system-lake.vercel.app"><img src="https://img.shields.io/badge/Widd-Live%20Product-D4AF37?style=for-the-badge&labelColor=0B0F19" alt="Widd" /></a>
 <a href="https://sahihly.com"><img src="https://img.shields.io/badge/SAHihly-Live%20Product-D4AF37?style=for-the-badge&labelColor=0B0F19" /></a>
 <a href="https://airanktools.com"><img src="https://img.shields.io/badge/AI%20Rank-Live%20Product-D4AF37?style=for-the-badge&labelColor=0B0F19" /></a>
 <a href="https://linkedin.com/in/mohammed-abu-saada"><img src="https://img.shields.io/badge/LinkedIn-Connect-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0B0F19" /></a>
@@ -24,7 +26,7 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" width="100%" alt="9+ client projects, 2 live products, 90-hour training program, 2026 graduate" />
+<img src="assets/stats.svg" width="100%" alt="9+ client projects, 3 live products, 90-hour training program, 2026 graduate" />
 
 </div>
 
@@ -37,8 +39,8 @@ I'm an **Agentic AI Engineer** and **Computer Systems Engineering graduate (2026
 I work across the full journey: understanding a problem, designing the workflow, integrating models and tools, building the product, and shipping it.
 
 - **9+ client projects** across AI agents, chatbots, and workflow automation.
-- Built and launched **Sahihly** and **AI Rank**.
-- Delivering a **90-hour AI & Automation training program** at Areisto Academy.
+- Built and launched **Widd**, **Sahihly** and **AI Rank**.
+- Delivered a **90-hour AI & Automation training program** at Areisto Academy.
 - Focus areas: Agentic AI, multi-agent orchestration, RAG, voice AI, and API integrations.
 - Full-stack development with React, Next.js, Node.js, TypeScript, and Python.
 
@@ -49,6 +51,10 @@ I work across the full journey: understanding a problem, designing the workflow,
 <h2><img src="assets/h-work.svg" width="100%" alt="Featured Work" /></h2>
 
 <table>
+<tr>
+<td width="50%"><a href="https://pluto-system-lake.vercel.app"><img src="assets/card-widd.svg" width="100%" alt="Widd — AI clinic platform" /></a></td>
+<td width="50%"><a href="https://github.com/mohammed4122002/store-support-agent"><img src="assets/card-store.svg" width="100%" alt="Store Support Agent — LangGraph agent that waits for human approval" /></a></td>
+</tr>
 <tr>
 <td width="50%"><a href="https://sahihly.com"><img src="assets/card-sahihly.svg" width="100%" alt="Sahihly — Bilingual AI Detector and Humanizer" /></a></td>
 <td width="50%"><a href="https://airanktools.com"><img src="assets/card-airank.svg" width="100%" alt="AI Rank — Arabic AI Tools Directory" /></a></td>

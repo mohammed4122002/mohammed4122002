@@ -13,10 +13,10 @@ text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif} .m{font-family:'J
 <rect x="1" y="1" width="438" height="270" rx="18" fill="url(#bg)"/>
 <g clip-path="url(#cl)"><rect width="440" height="272" fill="url(#dots)"/>
 <circle cx="380" cy="40" r="170" fill="url(#spot)"><animate attributeName="cx" values="380;240;380" dur="9s" repeatCount="indefinite"/><animate attributeName="r" values="150;200;150" dur="6s" repeatCount="indefinite"/></circle>
-<text class="m" x="416" y="258" text-anchor="end" font-size="96" font-weight="900" fill="#fff" opacity=".05">06</text>
+<text class="m" x="416" y="258" text-anchor="end" font-size="96" font-weight="900" fill="#fff" opacity=".05">08</text>
 <rect y="0" width="110" height="272" fill="url(#sh)" transform="skewX(-18)"><animate attributeName="x" values="-200;540;540" keyTimes="0;.4;1" dur="6s" begin="4.0s" repeatCount="indefinite"/></rect></g>
 <g class="i" style="animation-delay:0.5s">
-<rect x="26" y="26" width="3" height="14" fill="#D4AF37"/><text class="m" x="38" y="38" font-size="11" letter-spacing="4" fill="#D4AF37">06 / CHATBOT</text>
+<rect x="26" y="26" width="3" height="14" fill="#D4AF37"/><text class="m" x="38" y="38" font-size="11" letter-spacing="4" fill="#D4AF37">08 / CHATBOT</text>
 <text x="26" y="82" font-size="21" font-weight="800" fill="url(#gt)">WhatsApp MBTI &amp; Payments</text>
 <text class="m" x="26" y="104" font-size="12.5" fill="#F5D87A" opacity=".9">Assessment + Delivery Bot</text>
 <g font-size="12.5" fill="#9aa4b2">
